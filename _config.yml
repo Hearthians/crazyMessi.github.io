@@ -26,11 +26,11 @@ author:
   avatar           : "self.jpg"
   name             : "Zhuodong Li"
   pronouns         : # example: "she/her"
-  bio              : "M.S. student in Computer Graphics"
-  location         : "Beijing, China"
-  employer         : "UCAS"
+  bio              : "Ph.D. student in Computer Graphics"
+  location         : "Guangzhou, China"
+  employer         : "HKUST(GZ)"
   uri              : # URL
-  email            : "lizd@ios.ac.cn" 
+  email            : "zli760@connect.hkust-gz.edu.cn" 
 
   # Academic websites
   academia         : # URL
