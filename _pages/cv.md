@@ -7,8 +7,8 @@ redirect_from:
   - /resume
 ---
 
-You can download my full CV here: [Zhuodong Li's Curriculum Vitae](../assets/autoCV.pdf)
+You can download my full CV here: [Zhuodong Li's Curriculum Vitae]({{ '/assets/autoCV.pdf' | relative_url }})
 
-<iframe src="../assets/autoCV.pdf" width="100%" height="800px" style="border: none;">
-  <p>Your browser does not support PDFs. Please <a href="../assets/autoCV.pdf">download the PDF</a> to view it.</p>
+<iframe src="{{ '/assets/autoCV.pdf' | relative_url }}" width="100%" height="800px" style="border: none;">
+  <p>Your browser does not support PDFs. Please <a href="{{ '/assets/autoCV.pdf' | relative_url }}">download the PDF</a> to view it.</p>
 </iframe>
